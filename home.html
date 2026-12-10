@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Humber Campus Connect - Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+
+  <main class="phone-frame">
+    <section class="screen active has-nav">
+      <header class="top-bar">
+        <img src="images/Humber-logo.png" alt="Humber Logo" style="width: 28px; height: 28px; object-fit: contain;">
+        <h2>Home</h2>
+      </header>
+      <div class="screen-content">
+        <h3 class="greeting">Welcome back, <span class="student-name-text">[Name]</span></h3>
+        <h4 class="section-heading">Interested events</h4>
+        <div id="home-interested-list" class="card-list"></div>
+      </div>
+    </section>
+
+    <!-- MODAL: CONFIRM REMOVE -->
+    <div id="modal-confirm-remove" class="modal hidden">
+      <div class="modal-box">
+        <h3>Remove Event</h3>
+        <p>Are you sure you want to remove this event from your schedule?</p>
+        <div class="prompt-actions" style="width: 100%; gap: 10px;">
+          <button id="btn-remove-yes" class="btn-primary">Yes</button>
+          <button id="btn-remove-cancel" class="btn-secondary">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="bottom-nav">
+      <a href="feed.html" class="nav-btn" aria-label="Feed" style="text-decoration: none;">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="16" rx="2"/>
+          <line x1="7" y1="9" x2="17" y2="9"/>
+          <line x1="7" y1="13" x2="17" y2="13"/>
+          <line x1="7" y1="17" x2="13" y2="17"/>
+        </svg>
+        <span>Feed</span>
+      </a>
+      <a href="home.html" class="nav-btn active" aria-label="Home" style="text-decoration: none;">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>
+        </svg>
+        <span>Home</span>
+      </a>
+      <a href="profile.html" class="nav-btn" aria-label="Profile" style="text-decoration: none;">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>
+        </svg>
+        <span>Profile</span>
+      </a>
+    </nav>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

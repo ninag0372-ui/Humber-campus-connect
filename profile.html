@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Humber Campus Connect - Profile</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-page="profile">
+
+  <main class="phone-frame">
+    <section class="screen active has-nav">
+      <header class="top-bar">
+        <img src="images/Humber-logo.png" alt="Humber Logo" style="width: 28px; height: 28px; object-fit: contain;">
+        <h2>Profile</h2>
+      </header>
+      <div class="center-stack">
+        <img src="images/stan-profile.png" alt="Stan Moore" class="avatar-circle large" style="object-fit: cover;">
+        <h2 id="profile-name">Stan Moore</h2>
+        <p id="profile-number" class="muted-text">Student #</p>
+        <p class="profile-info"><strong>Program:</strong> <span id="profile-program"></span></p>
+        <p class="profile-info"><strong>Semester:</strong> <span id="profile-semester"></span></p>
+        <div class="profile-menu">
+          <button id="btn-see-timetable" class="menu-item">
+            <span>See Timetable</span>
+            <span>&rsaquo;</span>
+          </button>
+          <a href="settings.html" class="menu-item" style="text-decoration: none;">
+            <span>Settings</span>
+            <span>&rsaquo;</span>
+          </a>
+          <button id="btn-connect-calendar" class="menu-item">
+            <span>Connect Booked Events to Phone Calendar</span>
+            <span id="calendar-status" class="muted-text">Off</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <nav class="bottom-nav">
+      <a href="feed.html" class="nav-btn" aria-label="Feed" style="text-decoration: none;">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="16" rx="2" />
+          <line x1="7" y1="9" x2="17" y2="9" />
+          <line x1="7" y1="13" x2="17" y2="13" />
+          <line x1="7" y1="17" x2="13" y2="17" />
+        </svg>
+        <span>Feed</span>
+      </a>
+      <a href="home.html" class="nav-btn" aria-label="Home" style="text-decoration: none;">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
+        </svg>
+        <span>Home</span>
+      </a>
+      <a href="profile.html" class="nav-btn active" aria-label="Profile" style="text-decoration: none;">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 21c0-4 3.5-7 8-7s8 3 8 7" />
+        </svg>
+        <span>Profile</span>
+      </a>
+    </nav>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
