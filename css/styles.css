@@ -62,12 +62,13 @@ body {
   left: 0;
   right: 0;
   height: 44px;
-  padding: 12px 24px 0;
+  padding: 12px 26px 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
+  letter-spacing: -0.2px;
   background-color: #fff;
   z-index: 25;
   pointer-events: none;
@@ -307,6 +308,8 @@ body[data-page="onboarding"] .pill.selected {
   display: flex;
   align-items: center;
   gap: 10px;
+  padding: 12px 16px;
+  background: #fafafa;
   padding: 14px 16px;
   background: #00275d;
   color: #fff;
@@ -579,8 +582,8 @@ body[data-page="onboarding"] .pill.selected {
 .check-circle {
   width: 44px;
   height: 44px;
-  border: 2px solid #00275d;
-  color: #00275d;
+  border: 2px solid #1e7e34;
+  color: #1e7e34;
   border-radius: 50%;
   display: flex;
   align-items: center;

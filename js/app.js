@@ -55,14 +55,14 @@ function initPage() {
           <rect x="13.5" y="0" width="2.5" height="12" rx="0.5"/>
         </svg>
         <svg viewBox="0 0 16 12" width="15" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-          <path d="M1.5 4.2C5.2 1 10.8 1 14.5 4.2"/>
-          <path d="M4.2 7C6.4 5 9.6 5 11.8 7"/>
-          <circle cx="8" cy="10" r="1.1" fill="currentColor" stroke="none"/>
+          <path d="M1.5 4.2a9.5 9.5 0 0 1 13 0"/>
+          <path d="M4.2 7a5.8 5.8 0 0 1 7.6 0"/>
+          <circle cx="8" cy="10.2" r="1" fill="currentColor" stroke="none"/>
         </svg>
-        <svg viewBox="0 0 22 12" width="20" height="11" fill="none" stroke="currentColor" stroke-width="1.5">
-          <rect x="1" y="1.5" width="17" height="9" rx="2"/>
-          <rect x="3" y="3.5" width="12" height="5" fill="currentColor" stroke="none"/>
-          <line x1="20" y1="4" x2="20" y2="8" stroke-width="2" stroke-linecap="round"/>
+        <svg viewBox="0 0 24 12" width="22" height="11" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="1" y="1.5" width="18" height="9" rx="2.2"/>
+          <rect x="3" y="3.5" width="14" height="5" rx="1" fill="currentColor" stroke="none"/>
+          <line x1="21" y1="4" x2="21" y2="8" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </div>
     `;
